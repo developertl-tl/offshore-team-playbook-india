@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://developertl-tl.github.io/offshore-team-playbook-india/sitemap.xml
